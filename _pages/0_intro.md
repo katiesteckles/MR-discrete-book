@@ -13,10 +13,10 @@ These are the materials that accompany the discrete maths part of the module Mat
 :link: ../_pages/1_Sets
 Sets
 ^^^
-```{figure} ../_images/0_matrix-w.svg
+```{figure} ../_images/venn-union-w.png
 :class: hidden dark:block
 ```
-```{figure} ../_images/0_matrix.svg
+```{figure} ../_images/venn-union.png
 :class: dark:hidden
 ```
 ````
@@ -39,11 +39,11 @@ Logic
 Relations and Functions
 ^^^
 
-```{figure} ../_images/3_dot_product.svg
+```{figure}../_images/lawsothoughttitlepage.jpg
 :width: 250
 :class: dark:hidden
 ```
-```{figure} ../_images/3_dot_product-w.svg
+```{figure} ../_images/lawsothoughttitlepage.jpg
 :width: 250
 :class: hidden dark:block
 ```
