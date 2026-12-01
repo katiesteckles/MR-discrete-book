@@ -10,7 +10,7 @@ These are the materials that accompany the discrete maths part of the module Mat
 `````{grid} 1 1 2 3
 
 ````{grid-item-card}
-:link: ../_pages/1.0_Matrices
+:link: ../_pages/1_Sets
 Sets
 ^^^
 ```{figure} ../_images/0_matrix-w.svg
@@ -22,23 +22,19 @@ Sets
 ````
 
 ````{grid-item-card}
-:link: ../_pages/2.0_Linear_systems
+:link: ../_pages/2_Logic
 
 Logic
 ^^^
 
-```{figure} ../_images/2_ns-consistent_systems.png
+```{figure} ../_images/lawsothoughttitlepage.jpg
 :width: 250
 :class: dark:hidden
-```
-```{figure} ../_images/2_ns-consistent_systems-w.png
-:width: 250
-:class: hidden dark:block
 ```
 ````
 
 ````{grid-item-card}
-:link: ../_pages/3.0_Vectors
+:link: ../_pages/3_Relations_and_functions
 
 Relations and Functions
 ^^^
