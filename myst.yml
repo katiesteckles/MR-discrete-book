@@ -37,11 +37,11 @@ project:
             - file: _pages/2.2_Logical_connectives.md
             - file: _pages/2.3_Implication.md
             - file: _pages/2.4_Logical_equivalence.md
-            - file: _pages/2.5_Propositional_logic_and_sets.md
-            - file: _pages/2.6_Proof.md            
-            - file: _pages/2.7_Predicate_logic.md
-            - file: _pages/2.8_Instantiation_and_quantification.md
-            - file: _pages/2.9_Predicate_logic_and_sets.md
+            - file: _pages/2.5_Propositional_logic_and_sets.md      
+            - file: _pages/2.6_Predicate_logic.md
+            - file: _pages/2.7_Instantiation_and_quantification.md
+            - file: _pages/2.8_Predicate_logic_and_sets.md
+            - file: _pages/2.9_Proof.md
             - file: _pages/2.10_Logic_exercises.md
 #        - title: Exercises Solutions
 #          children:
