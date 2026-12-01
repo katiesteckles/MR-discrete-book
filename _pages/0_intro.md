@@ -7,11 +7,11 @@ numbering: false
 
 These are the materials that accompany the discrete maths part of the module Mathematical Reasoning, as part of the first year of the Mathematics course at Manchester Metropolitan University. While these notes cover all of the material necessary for students to successfully pass the unit, it is advisable to seek out other sources of information - either on the internet, or in textbooks. Mathematical notation can differ between authors, and these notes have been written using notation that is commonly found elsewhere, but might have some differences.
 
-<!--`````{grid} 1 1 2 3
+`````{grid} 1 1 2 3
 
 ````{grid-item-card}
 :link: ../_pages/1.0_Matrices
-Matrices
+Sets
 ^^^
 ```{figure} ../_images/0_matrix-w.svg
 :class: hidden dark:block
@@ -24,7 +24,7 @@ Matrices
 ````{grid-item-card}
 :link: ../_pages/2.0_Linear_systems
 
-Systems of Linear Equations
+Logic
 ^^^
 
 ```{figure} ../_images/2_ns-consistent_systems.png
@@ -40,7 +40,7 @@ Systems of Linear Equations
 ````{grid-item-card}
 :link: ../_pages/3.0_Vectors
 
-Vectors
+Relations and Functions
 ^^^
 
 ```{figure} ../_images/3_dot_product.svg
@@ -52,55 +52,7 @@ Vectors
 :class: hidden dark:block
 ```
 ````
-
-````{grid-item-card}
-:link: ../_pages/4.0_Coordinate_geometry
-
-Co-ordinate Geometry
-^^^
-
-```{figure} ../_images/4_line_line_distance.svg
-:width: 250
-:class: dark:hidden
-```
-```{figure} ../_images/4_line_line_distance-w.svg
-:width: 250
-:class: hidden dark:block
-```
-````
-
-````{grid-item-card}
-:link: ../_pages/5.0_Vector_spaces
-
-Vector Spaces
-^^^
-
-```{figure} ../_images/5_subspaces.svg
-:width: 250
-:class: dark:hidden
-```
-```{figure} ../_images/5_subspaces-w.svg
-:width: 250
-:class: hidden dark:block
-```
-````
-
-````{grid-item-card}
-:link: ../_pages/6.0_Linear_transformations
-
-Linear Transformations
-^^^
-
-```{figure} ../_images/6_linear_transformation.svg
-:width: 250
-:class: dark:hidden
-```
-```{figure} ../_images/6_linear_transformation-w.svg
-:width: 250
-:class: hidden dark:block
-```
-````
-`````-->
+`````
 
 Students are advised to read through the relevant section of the lecture notes prior to attending the lecture. Do not worry about trying to understand everything when you first read through it. Reading mathematics is not like reading a novel: it often requires repeated reading of a passage before you fully grasp the concepts that are being explained. In the lectures we will explain the various topics and provide more insight to complement what is written in the notes.
 
