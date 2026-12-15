@@ -49,10 +49,11 @@ project:
         - file: _pages/3_Relations_and_functions.md
           children:
             - file: _pages/3.1_Relations.md
-            - file: _pages/3.2_Functions.md
-            - file: _pages/3.3_Combining_functions.md
-            - file: _pages/3.4_Rational_functions_and_partial_fractions.md
-            - file: _pages/3.5_Functions_exercises.md
+            - file: _pages:3.2_Combining_relations.md
+            - file: _pages/3.3_Functions.md
+            - file: _pages/3.4_Combining_functions.md
+            - file: _pages/3.5_Rational_functions_and_partial_fractions.md
+            - file: _pages/3.6_Functions_exercises.md
 #        - title: Exercises Solutions
 #          children:
 #                - file: _pages/A3_Functions_exercises_solutions.md
