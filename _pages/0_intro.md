@@ -39,11 +39,11 @@ Logic
 Relations and Functions
 ^^^
 
-```{figure}../_images/lawsothoughttitlepage.jpg
+```{figure}../_images/composed-relation-visualised.png
 :width: 250
 :class: dark:hidden
 ```
-```{figure} ../_images/lawsothoughttitlepage.jpg
+```{figure} ../_images/composed-relation-visualised-w.png
 :width: 250
 :class: hidden dark:block
 ```
