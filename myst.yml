@@ -42,7 +42,7 @@ project:
             - file: _pages/2.7_Instantiation_and_quantification.md
             - file: _pages/2.8_Predicate_logic_and_sets.md
             - file: _pages/2.9_Proof.md
-            - file: _pages/2.10_Logic_exercises.md
+ #           - file: _pages/2.10_Logic_exercises.md
 #        - title: Exercises Solutions
 #          children:
 #                - file: _pages/A2_Logic_exercises_solutions.md
@@ -51,9 +51,9 @@ project:
             - file: _pages/3.1_Relations.md
             - file: _pages/3.2_Combining_relations.md
             - file: _pages/3.3_Functions.md
-            - file: _pages/3.4_Combining_functions.md
-            - file: _pages/3.5_Rational_functions_and_partial_fractions.md
-            - file: _pages/3.6_Functions_exercises.md
+ #           - file: _pages/3.4_Combining_functions.md
+ #           - file: _pages/3.5_Rational_functions_and_partial_fractions.md
+ #           - file: _pages/3.6_Functions_exercises.md
 #        - title: Exercises Solutions
 #          children:
 #                - file: _pages/A3_Functions_exercises_solutions.md
