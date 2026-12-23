@@ -13,4 +13,3 @@ In this section:
 * [Instantiation and quantification](/instantiation-and-quantification)
 * [Predicate logic and sets](/predicate-logic-and-sets)
 
-<!-- * [Exercises](/logic-exercises) -->
